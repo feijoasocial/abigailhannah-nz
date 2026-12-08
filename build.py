@@ -586,6 +586,8 @@ def main():
     write("/quiz/", "quiz.html", priority="0.7")
     for name in ("about", "map", "contact", "privacy", "terms"):
         write(f"/{name}/", f"{name}.html", priority="0.6")
+    write("/podcast-guest-terms/", "guest-terms.html", noindex=True)  # guest T&Cs: live for guests, kept out of Google and the sitemap
+    pages.pop()
     for slug, t in THANKS.items():  # thank-you pages the forms redirect to (noindex, kept out of the sitemap)
         write(f"/thanks/{slug}/", "thanks.html", t=dict(t, form=slug))
         pages.pop()
