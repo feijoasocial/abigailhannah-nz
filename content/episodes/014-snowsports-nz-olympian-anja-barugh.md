@@ -6,7 +6,7 @@ updated: 2026-10-27
 description: Olympic halfpipe skier Anja Barugh shares her road to Beijing, the best New Zealand ski fields for learners and experts, and why you should try skiing.
 seoTitle: Halfpipe skiing and NZ ski fields with Anja Barugh
 focusKeyword: New Zealand ski fields
-image: /images/uploads/2022/06/85aecc4359bf442d78942d0b0f3d9120.jpg
+image: ''
 imageAlt: ''
 categories:
 - Podcast
