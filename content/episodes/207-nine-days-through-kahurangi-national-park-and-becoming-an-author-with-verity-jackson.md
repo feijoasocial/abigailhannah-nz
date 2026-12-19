@@ -1,6 +1,6 @@
 ---
 title: '207: Nine Days Through Kahurangi National Park and Becoming an Author with Verity Jackson'
-slug: 207-nine-days-through-kahurangi-national-park-and-becoming-a-published-author-with-verity-jackson
+slug: 207-nine-days-through-kahurangi-national-park-and-becoming-an-author-with-verity-jackson
 date: 2026-12-18
 updated: 2026-12-19
 description: Verity Jackson's nine-day tramp through Kahurangi National Park, from the Wangapeka and Leslie-Karamea to the Tablelands, plus her food plan and her new book.
