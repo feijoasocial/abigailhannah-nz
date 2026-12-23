@@ -1,4 +1,4 @@
-# Instagram reel for each episode, collected from @aotearoa_adventures_ on 23 Dec 2026.
+# Instagram reel for each episode, collected from @aotearoa_adventures_ and @abigailhannnah on 23 Dec 2026.
 # slug: episode page slug. reel = the launch reel (closest to release); extra = other reels for the same episode.
 # Saved only: build.py does not read this file yet (no embeds on the site).
 207-nine-days-through-kahurangi-national-park-and-becoming-an-author-with-verity-jackson:
@@ -89,6 +89,10 @@
 179-vanlife-and-revisiting-favourite-new-zealand-hidden-gems-with-daniel-mauden:
   episode: 179
   reel: https://www.instagram.com/reel/DWpFWgCjLBB/
+177-first-time-packraft-adventures-and-hiking-to-lake-crucible-with-charlotte:
+  episode: 177
+  reel: https://www.instagram.com/reel/DWPmoZ0lGd-/
+  account: abigailhannnah
 176-a-locals-guide-to-northland-and-building-hiking-communities-with-hannah-whittaker:
   episode: 176
   reel: https://www.instagram.com/reel/DWfCIc8iUId/
@@ -122,9 +126,17 @@
 166-caravan-living-as-a-family-and-writing-music-on-the-road-with-emily-charles:
   episode: 166
   reel: https://www.instagram.com/reel/DTY1kk0j2-n/
+165-an-18-day-mission-through-nelson-lakes-kahurangi-and-abel-tasman-with-the-national-park-trifecta:
+  episode: 165
+  reel: https://www.instagram.com/reel/DTJY4Ntjvda/
+  account: abigailhannnah
 164-five-months-sobo-on-te-araroa-and-finding-community-with-deni-estivill:
   episode: 164
   reel: https://www.instagram.com/reel/DTEPQRbkuEP/
+163-best-spots-and-hidden-gems-in-the-bay-of-plenty-coromandel-with-ciska:
+  episode: 163
+  reel: https://www.instagram.com/reel/DS_FpgDCqNC/
+  account: abigailhannnah
 162-we-are-kayaking-from-cape-reinga-to-tauranga-to-raise-20-000-:
   episode: 162
   reel: https://www.instagram.com/reel/DS89s6SDpuj/
@@ -182,9 +194,17 @@
 143-intro-to-rock-climbing-and-nzs-best-crags-with-josh-parker:
   episode: 143
   reel: https://www.instagram.com/reel/DOiK5TgigLo/
+142-tramping-and-exploring-aotea-great-barrier-island-with-kristina-montgomerie:
+  episode: 142
+  reel: https://www.instagram.com/reel/DOLIvtIClhs/
+  account: abigailhannnah
 141-best-christchurch-and-canterbury-adventures-with-kids-with-jasmine-trafford:
   episode: 141
   reel: https://www.instagram.com/reel/DODC7PEjT8C/
+140-off-track-tramping-to-the-unknown-in-rockburn-valley-with-sarah-morrison:
+  episode: 140
+  reel: https://www.instagram.com/reel/DN7lm3tjfxh/
+  account: abigailhannnah
 139-slow-travel-in-an-ev-and-catlins-dunedin-and-oamaru-with-mature-flaneur-tim-ward:
   episode: 139
   reel: https://www.instagram.com/reel/DNzlADN2OUz/
@@ -236,6 +256,14 @@
 121-avoiding-vanlife-mistakes-and-life-on-the-road-in-nz-with-tiff-and-nathan:
   episode: 121
   reel: https://www.instagram.com/reel/DF6CEmDz6pO/
+120-multi-passionate-adventures-and-the-olivine-ice-plateau-with-alexander-hillary:
+  episode: 120
+  reel: https://www.instagram.com/reel/DF0zTbDv0t9/
+  account: abigailhannnah
+119-three-teens-900km-cape-to-cape-human-powered-journey-with-olly-will-and-thomas:
+  episode: 119
+  reel: https://www.instagram.com/reel/DD5Q20Li1QT/
+  account: abigailhannnah
 118-hut-bagging-and-visiting-over-500-doc-huts-with-benjamin-pigott:
   episode: 118
   reel: https://www.instagram.com/reel/DD0SCIhCIon/
@@ -350,6 +378,10 @@ plb-safety:
 aoraki-mount-cook-national-park:
   episode: 79
   reel: https://www.instagram.com/reel/C4-MPBHrb3W/
+10-great-walks-in-10-days:
+  episode: 78
+  reel: https://www.instagram.com/reel/C4eqcw5Ln4Z/
+  account: abigailhannnah
 solo-old-ghost-road:
   episode: 77
   reel: https://www.instagram.com/reel/C4aEXe7uk4e/
@@ -428,6 +460,10 @@ paragliding-new-zealand:
 051-bikepacking-south-island:
   episode: 51
   reel: https://www.instagram.com/reel/Cwe3GLiAuJt/
+050-family-caravan:
+  episode: 50
+  reel: https://www.instagram.com/reel/CwJplj6ApIK/
+  account: abigailhannnah
 049-dusky-track-fiordland:
   episode: 49
   reel: https://www.instagram.com/reel/Cv4B0HKArv-/
