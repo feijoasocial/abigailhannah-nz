@@ -1,97 +1,261 @@
 ---
-title: "The Best Way To Spend A Night Camping At Tawharanui"
+title: "Why Tāwharanui is one of my favourite places to camp"
 slug: "tawharanui-camping"
 date: 2019-10-08
-updated: 2023-01-31
-description: "Whether you like roughing it or you prefer DIY glamping, the Tawharanui Peninsula is one of the best spots in Auckland for overnight camping. Here’s all you…"
-seoTitle: ""
-focusKeyword: ""
-image: "/images/uploads/2019/10/190219-01128Large29.jpg"
-imageAlt: ""
+updated: 2026-12-24
+description: "How to camp at Tāwharanui Regional Park, 90 minutes from Auckland: booking, gate times, what to pack, where to snorkel and my tips for seeing kiwi at night."
+seoTitle: "Tāwharanui campground review: honest 2027 camping guide"
+focusKeyword: "tawharanui camping"
+image: "/images/blog/tawharanui-bay-evening-light.jpg"
+imageAlt: "Evening light over a curved white sand beach at Tāwharanui, with harakeke in front and green hills behind"
 categories: ["North Island"]
 tags: ["camping", "getaway", "RegionalPark", "Tawharanui"]
 oldUrl: "https://abigailhannah.nz/2019-tawharanui-camping/"
+showUpdated: true
+related: ["northland-road-trip-guide", "rangitoto-island-walks", "tama-lakes-track-winter"]
 ---
-### Whether you like roughing it or you prefer DIY glamping, the Tawharanui Peninsula is one of the best spots in Auckland for overnight camping. Here’s all you need to know if you’re interested in staying at this beautiful, serene campground.
+Tāwharanui is no secret. Surfers know it, and so does anyone who likes to go camping close to Auckland. But it still blows my mind that more than a million people live within an hour and a half of this place, and I've been here so many times and found it empty.
 
-![the-best-way-to-spend-a-night-camping-at-tawharanui-beach-auckland](/images/legacy/2019-tawharanui-camping/the-best-way-to-spend-a-night-camping-at-tawharanui-beach-auckland.jpg)
+The beaches get all the attention, and fair enough. But my favourite part of Tāwharanui camping starts after dark. The main park gates shut in the evening, the day visitors head home, and if you're staying the night, you get to go looking for kiwi.
 
-Tawharanui is one of my favourite camping spots. It is so close to Auckland, making it super convenient and the regional park is just spectacular. The peninsula is a predator-free bird sanctuary and if you’re lucky, you’ll hear the calls of kiwis at night. If you’re extra lucky, you may even spot one! The coastal area is also a marine sanctuary, making for great snorkelling and lots of wildlife in the rockpools. Auckland Council runs a campsite in the regional park and it’s such a great place to spend a night or few so you can fully explore the area. I love my stay in the park every time I go!
+Whether you like roughing it or you prefer DIY glamping, Tāwharanui Regional Park is one of the best spots near Auckland for overnight camping. My first visit was in 2016, and I've been countless times since then, in summer, winter and everything in between. I was back in December 2026, so here's everything you need to know for a 2027 trip.
 
-![camping-at-tawharauni-beach-auckland](/images/legacy/2019-tawharanui-camping/camping-at-tawharauni-beach-auckland.jpg)
+## Tāwharanui camping at a glance
 
-## How To Get To Tawharanui Regional Park
+| | |
+| --- | --- |
+| **Where** | Tāwharanui Regional Park, 1181 Takatu Road, about 1.5 hours north of Auckland |
+| **Cost** | $18.50 per adult and $7 per child, per night. Infants are free |
+| **Booking** | Essential, through [Auckland Council](https://www.aucklandcouncil.govt.nz/en/parks-recreation/stay-at-park/find-accommodation/accommodation-details/79.html), up to six months ahead |
+| **Ways to camp** | All modes are permitted, including tents, campervans and caravans |
+| **Main park gates** | 6am to 9pm in daylight saving, 6am to 7pm the rest of the year |
+| **Check-in and check-out** | Both 11am |
+| **Longest stay** | 7 nights |
+| **Facilities** | Long drop toilets, drinking water, and rubbish and recycling bins. No flushing toilets, showers, cooking facilities or power |
+| **Not allowed** | Dogs, fires, fishing in the marine reserve |
+| **Best for** | Kiwi spotting, snorkelling, surfing, easy bush walks |
 
-Getting to Tawharanui from Auckland is easy! Follow SH1 North before turning off at Warkworth towards Matakana. From Matakana, follow signs and head east towards the peninsula. The route is well sign posted and easy to follow. It takes about 1.5 hours, depending on traffic and which part of Auckland you are leaving from.
+![Tents, awnings and cars on the grass at Tāwharanui campground, with native bush behind](/images/blog/tawharanui-campground-tents.jpg)
 
-## How To Book Your Stay
+## Is Tāwharanui campground worth it?
 
-The campsite is best booked online via the [Auckland Council website](https://www.aucklandcouncil.govt.nz/parks-recreation/stay-at-park/Pages/accommodation-details.aspx?itemID=79). Check your email after booking as you will be sent an access code for the gated campground. It may be worth writing the code down and keeping it handy, as 3G/4G can be patchy in the regional park. In summer, the campsite is usually fully booked over the weekends and Christmas period, so get in quick if you want those dates!
+It's SO worth it. It's one of my favourite places to camp. There's so much to do, but it's peaceful too, and you really get to unwind and relax. It's close enough to Auckland that you can go on Friday after work and be back for Monday.
 
-My favourite times to visit are mid-week in summer or a spring/autumn weekend. That way you still get the fabulous weather & a fun experience with fewer people at the campsite. Despite this, the campsite never feels crowded, I’ve stayed there on Christmas Day & despite being fully booked, it didn’t feel cramped!
+![Golden light at sunset over the beach at Tāwharanui, with tall grasses in front](/images/uploads/2019/10/190219-01128Large29.jpg)
 
-![the-best-way-to-spend-a-night-camping-at-tawharanui-beach-auckland](/images/legacy/2019-tawharanui-camping/the-best-way-to-spend-a-night-camping-at-tawharanui-beach-auckland-2.jpg)
+## How to see kiwi at Tāwharanui
 
-## What To Bring
+This is the reason to stay the night. If you're lucky, you'll hear kiwi calling in the dark. If you're extra lucky, you may even spot one! Kiwi come out after dark, and as a camper you're already there.
 
-The campsite has basic amenities, including drop toilets and taps for water. There is no electricity and no showers or cooking facilities. Auckland Council also ask that you take any rubbish home with you as there are no bins on site.
+I've had success in two places, and in both of them a kiwi wandered right out across the path in front of me.
 
-This is my roundup of what you need to pack for your stay in the regional park. Keep in mind that you’re able to drive your vehicle into the tents only campground, so you don’t have to carry gear far & you can leave things in your car for storage. My list is in three categories from basic to over the top!
+1. **The little road on the left before the campground.** Climb over the stile and follow the gravel road. You can often hear them in the bushes. Stop and wait, and sometimes they'll come onto the road and cross it, which makes them really easy to see.
+2. **The little green hillock between Anchor Bay and the next bay.** You'll notice small trails of flattened grass. These are the tracks the kiwi use to get to the beach and forage for food.
 
-### The Essentials:
+Between these two spots I have always seen kiwi, so I'm crossing my fingers for you too.
 
-- - Tent
-  - Cooker, gas & lighter
-  - Sleeping bags
-  - Sleeping mat
-  - Food
-  - Plates, bowls, spoons
-  - Camping pots & pans
-  - Pot scrubber
-  - Lamp
-  - Water bottle
-  - Change of clothes
-  - First aid kit
+My top tips:
 
-### Nice to have:
+- **Walk very quietly and listen.** Kiwi stomp! They're loud when they forage, so you'll probably hear one before you see it.
+- **Pause and wait.** If you hear rustling, stay still. They'll often come out to you.
+- **Use a red light.** A good head torch with a red light mode is ideal.
+- **Stick to open areas.** Kiwi are harder to spot in the bush, so walk along the road and let them cross in front of you.
+- **Check the moon.** Kiwi are less active in a full moon, but easier to see under the moonlight, so just be aware.
 
-- - Head torch
-  - Air mattress & pump
-  - A book to read
-  - Water canteen
-  - Table & chairs
-  - Power bank
-  - Walking shoes
-  - Togs
-  - Towels
-  - Sandcastle spade
-  - Snorkel gear
-  - Boogie boards
-  - Hammocks
+Give them plenty of space, stay on the tracks, and keep the white light and camera flash off.
 
-### You’re extra!
+![A kiwi walking past a fence and bushes at night, lit by a red torch](/images/blog/tawharanui-kiwi-at-night-red-light.jpg)
 
-- - Gas BBQ
-  - Solar shower & shower tent
-  - Blow up couches
-  - Gazebo
-  - Pillows & extra blankets
-  - Multi-room tent
-  - Surf boards
-  - Paddle boards
-  - Bicycles
-  - Kayak
+*Spot the kiwi! This is what they look like by red light.*
 
-![camping-at-tawharanui-marine-reserve-regional-park-auckland-camping](/images/legacy/2019-tawharanui-camping/camping-at-tawharanui-marine-reserve-regional-park-auckland-camping.jpg)
+## How to book the campground
 
-### Things To Do In Tawharanui Regional Park
+Book online through [Auckland Council's Tāwharanui campground page](https://www.aucklandcouncil.govt.nz/en/parks-recreation/stay-at-park/find-accommodation/accommodation-details/79.html). Bookings open six months ahead, so set yourself a reminder: 25 June for a Christmas Day stay, and 1 July for New Year's Day. Summer weekends fill up quickly too, so get in quick if you want those dates!
 
-There are so many activities to do at Tawharanui, with an extensive coastline & a choice of walks, you’re bound to find something that you love doing. On a summer's day, the beach is my first choice. I love to relax on the white sand, build a sandcastle, or spend hours exploring the rock pools. The mid-size waves are great for boogie boarding, surfing or swimming in. Since there is a marine reserve on the north side of the peninsula, the waters are bustling with wildlife. Put on your snorkel gear to see all sorts of marine creatures below the surface.
+In winter there's usually lots of availability, even on weekends. It's ideal for checking the weather and planning a last-minute escape.
 
-If the beach isn’t your favourite, you’re in luck, because there are a handful of walking and cycling tracks throughout the park. I love to walk out to the end of the peninsula, to the lookout at Takatu Point. On a clear day, you can see as far a Whangarei heads, Great Barrier Island and the Coromandel! In the evenings, you may want to wander through the bush and try your luck at seeing our native bird, the kiwi.
+All modes of camping are permitted, so bring the tent, the campervan or the caravan. Choose the option that matches your set-up when you book.
 
-![camptawharanui04](/images/legacy/2019-tawharanui-camping/camptawharanui04.jpg)
+![Caravans and tents on the grass at Tāwharanui campground, surrounded by native bush with the sea behind](/images/blog/tawharanui-campground-caravans-and-tents.jpg)
 
-I hope you find this guide helpful. I absolutely love spending time in Auckland’s regional parks and Tawharanui is no exception. I love that you can spend a few nights at the campground as I find time away from home so refreshing. Get amongst nature and have the best time! I know you will.
+Check your email after booking, as that's where your gate code for the campground will be. Write it down before you leave home. Phone signal can be patchy, but you can generally find some in the park. The [LastBar app](https://lastbar.online/) maps where other people have picked up signal, so you can check before you go.
 
-xoxo
+![LastBar map of phone signal along Takatu Road and around Tāwharanui, with coloured hexagons showing signal strength](/images/blog/tawharanui-lastbar-signal-map.jpg)
+
+*Phone signal around Tāwharanui in December 2026, from the LastBar app. Green is strong and red is weak.*
+
+**My favourite times to go** are midweek in summer, or a weekend in spring or autumn. You still get lovely weather, with fewer people around. That said, I've stayed on Christmas Day when it was fully booked and it didn't feel cramped.
+
+## How to get to Tāwharanui from Auckland
+
+Follow SH1 north to Warkworth, turn off towards Matakana, then follow the signs out along Takatu Road to the peninsula. It takes about 1.5 hours, depending on traffic and which part of Auckland you're leaving from.
+
+There are no shops nearby once you're in the park, so grab your food on the way.
+
+**Camping?** The campground is on your left, behind a locked gate, before you reach the main car park.
+
+**Here for the day?** Carry on to the main car park at Anchor Bay. There are clean, flushing toilets there. Keep an eye on the time so you're out before the main gates close.
+
+## What the campground is like
+
+Sites aren't allocated, so you drive in and find a spot you like. When you come into the campground, there's a fork in the road:
+
+- **Left takes you to Pukeko Alley,** which I find a little more open.
+- **Right takes you to the rest of the campground.** There are more trees, so it's more sheltered, but you're closer to your neighbours and it gets busier.
+
+Both have really good options, and there are toilets, water taps and easy beach access all the way along.
+
+It's a basic campsite and a very well-run one. The toilets are long drops only, so there are no flushing toilets. There are no showers, cooking facilities or power either. You'll find rubbish and recycling bins on the right as you approach the campground.
+
+The tap water is drinkable, but it can sometimes have a funny taste. If you're picky, bring fresh water from home or a filter.
+
+![Tāwharanui campground seen from the hill above, with tents and vehicles between the trees, sand dunes and the sea](/images/blog/tawharanui-campground-from-the-hill.jpg)
+
+## What to pack
+
+You can drive right in, so you won't be carrying gear far, and you can leave things in your car for storage. Here's my list, from basic to over the top.
+
+**The essentials**
+
+- Tent, sleeping bag and sleeping mat
+- Gas cooker, gas and a lighter
+- Pots, plates, bowls, cutlery and a scrubber
+- Food and a water bottle
+- Head torch with a red light, for the kiwi
+- Warm layers and a change of clothes
+- First aid kit
+- Rubbish bags
+
+**Nice to have**
+
+- Togs and towels
+- Snorkel gear
+- Boogie board
+- Sandcastle spade
+- Walking shoes
+- Table and chairs
+- Air mattress and pump
+- Lantern and power bank
+- Water container
+- Hammock and a book
+
+**You're extra!**
+
+- Gas BBQ
+- Solar shower and shower tent (it can't hang from the trees)
+- Gazebo
+- Multi-room tent
+- Surfboard, paddle board or kayak
+- Bikes
+- Blow-up couch, pillows and extra blankets
+
+## Things to do at Tāwharanui
+
+### Snorkel, swim and surf
+
+![Swimmers in the clear water along the white sand beach at Tāwharanui, seen from the dunes](/images/blog/tawharanui-beach-from-the-dunes.jpg)
+
+On a summer's day, the beach is my first choice. I love to relax on the white sand, build a sandcastle, or spend hours exploring the rock pools, which are full of wildlife. Look closely and you might even spot a nudibranch!
+
+![A white nudibranch with bright orange spots and purple tentacles in a rock pool at Tāwharanui](/images/blog/tawharanui-nudibranch-rock-pool.jpg)
+
+Tāwharanui is SO good for snorkelling. Head to the rocks at the west end of the beach, near the campground. You'll see snapper, and you might see some rays.
+
+It comes down to the weather on the day. Pick a calm one, and check the tides, wind and swell before you get in, as it can get stormy with big waves.
+
+The mid-size waves are great for boogie boarding and swimming, or surfing if the surf is up. It's also super good for kayaking and paddle boarding. In the busier months there's a surf lifesaving patrol, so swim between the flags.
+
+### Explore the caves and pools at low tide
+
+Anchor Bay is the main beach. To the east of it there's another small beach you can only get to at low tide, with sea caves, mermaid pools and jump spots to explore. It's like a big playground. Check the tide times first, so you're not caught out on the way back, and check the depth before you jump.
+
+![Abigail floating on her back in a clear green rock pool beside the sea at Tāwharanui](/images/blog/tawharanui-rock-pool-swim.jpg)
+
+![Abigail on the sand at Tāwharanui, seen from inside a sea cave](/images/blog/tawharanui-sea-cave-low-tide.jpg)
+
+![Jumping off the rocks into clear green water at Tāwharanui](/images/blog/tawharanui-jumping-off-the-rocks.jpg)
+
+### Walk the Ecology Trail
+
+If you're short on time, do this one. It's the best walk for native wildlife. It starts from the Sanctuary Hut, near the main car park, and you follow the yellow markers for 4km, which takes about two hours return.
+
+![Wooden track sign at Tāwharanui pointing to the North Coast Trail, Ecology Trail, Fishermans Track, Sanctuary Hut and Westend Track](/images/blog/tawharanui-ecology-trail-sign.jpg)
+
+### Walk out to Takatu Point
+
+For a longer walk, head out to the lookout at the end of the peninsula. On a clear day you can see as far as Whangārei Heads, Great Barrier Island and the Coromandel.
+
+There are mountain bike trails too. Some tracks are for walkers only, including the Ecology Trail and the Westend Track, so check the signs before you ride.
+
+A lot of the park is also a working farm, so leave every gate the way you found it.
+
+![Evening view over farmland and the coastline at Tāwharanui](/images/blog/tawharanui-evening-view-from-farmland.jpg)
+
+## The birds you might see
+
+What used to be farmland has been restored over many years, and so much birdlife has come back. There's a predator-proof fence across the peninsula, which is why the wildlife here is so good. Dogs aren't allowed, since it's a sanctuary.
+
+These are the birds I've seen at Tāwharanui:
+
+- Kiwi
+- Takahē
+- Kākā
+- Pāteke (brown teal)
+- Whitehead
+- Bellbird
+- Tūī
+- Kererū
+- Pīwakawaka (fantail)
+- Pūkeko
+- Banded rail
+
+![A kererū sitting in a leafy tree at Tāwharanui](/images/blog/tawharanui-kereru.jpg)
+
+![A kākā perched on a tree trunk at Tāwharanui](/images/blog/tawharanui-kaka.jpg)
+
+So much of that is down to volunteers. The Tāwharanui Open Sanctuary Society, or TOSSI, does trapping and planting days with the council, and you can get involved through [their website](https://www.tossi.org.nz/). If trapping sounds like your thing, I talked all about conservation with [Sam the Trap Man on the podcast](https://abigailhannah.nz/131-conservation-and-lessons-from-the-bush-with-bushman-sam-the-trap-man/).
+
+![The green Sanctuary Hut at Tāwharanui, with a pōhutukawa in flower behind it](/images/blog/tawharanui-sanctuary-hut.jpg)
+
+## Marine reserve rules
+
+The north side of the peninsula is a marine reserve. You can't fish, and you can't take anything, shells included. The [Department of Conservation has the full rules](https://www.doc.govt.nz/parks-and-recreation/places-to-go/auckland/places/tawharanui-marine-reserve/).
+
+## Tāwharanui camping FAQs
+
+**How far ahead can you book?**  
+Up to six months. Book early for Christmas, New Year and summer weekends.
+
+**Can you take a campervan or caravan?**  
+Yes, all modes of camping are permitted. Check the council's booking page for the details for your vehicle.
+
+**Can you take a dog?**  
+No, dogs aren't allowed anywhere in the park, since it's a sanctuary.
+
+**Can you have a campfire?**  
+No, fires are banned at all times. Bring a gas cooker.
+
+**Are there showers or flushing toilets?**  
+No, the toilets are long drops only. You can bring a solar shower and shower tent.
+
+**Can you drink the water?**  
+Yes, but it can sometimes taste a bit funny. Bring fresh water from home or a filter if you're picky.
+
+**Is there shade?**  
+The right side of the campground has more trees and more shelter. Pukeko Alley is more open, so a gazebo helps in summer.
+
+**Is Tāwharanui a DOC campsite?**  
+No, it's run by Auckland Council, so you book through the council website.
+
+**Can you see kiwi on a day trip?**  
+It's unlikely. Kiwi come out at night and the main gates close in the evening, so camp if you want a good chance.
+
+## Plan your trip
+
+If you're exploring more of the area, have a read of my [Northland road trip guide](https://abigailhannah.nz/northland-road-trip-guide/) or my guide to [walking Rangitoto Island](https://abigailhannah.nz/rangitoto-island-walks/). For more ideas close to the city, listen to [Veronika's best Auckland adventures for kids](https://abigailhannah.nz/123-best-auckland-adventures-for-kids-with-outdoorsy-hijabi-mum-veronika-edali/).
+
+![Walking along the wet sand at Tāwharanui at sunset](/images/legacy/2019-tawharanui-camping/camping-at-tawharauni-beach-auckland.jpg)
+
+Get amongst nature and have the best time! I know you will. And if you see a kiwi, tell me about it! I want to hear everything.
+
+Until then, keep adventuring :)

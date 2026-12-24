@@ -580,6 +580,8 @@ def main():
     for p in posts:
         cat = p["categories"][0] if p["categories"] else None
         rel = [x for x in posts if x is not p and (cat in x["categories"] if cat else True)][:3]
+        if p.get("related"):  # optional front matter: pick the "More from the blog" posts by slug
+            rel = [x for s in p["related"] for x in posts if x["slug"] == s][:3]
         write(p["url"], "post.html", p["updated"], "0.6", p=p, related=rel)
     if cfg.get("itinerary_form_embed"):
         write("/south-island-itinerary/", "itinerary.html", priority="0.7")
