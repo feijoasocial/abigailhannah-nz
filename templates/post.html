@@ -23,6 +23,7 @@
   <div class="post-layout">
     <div class="post-main">
       {% if p.image %}<img class="hero-art" src="{{ p.image }}" alt="{{ p.imageAlt }}" width="1200" height="800">{% if p.imageCaption %}<p class="hero-caption">{{ p.imageCaption }}</p>{% endif %}{% endif %}
+      {% if p.notice %}<p class="post-notice" role="note"><strong>Track update:</strong> {{ p.notice | safe }}</p>{% endif %}
       <div class="prose">{{ p.html | safe }}</div>
       {% if p.podcast_links %}
       <aside class="prose from-podcast" aria-label="From the podcast">

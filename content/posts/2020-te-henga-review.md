@@ -11,6 +11,7 @@ imageAlt: ""
 categories: ["North Island"]
 tags: ["bethells", "muriwai", "waitakere", "walks"]
 oldUrl: "https://abigailhannah.nz/2020-te-henga-review/"
+notice: "The full Te Henga Walkway is closed due to landslips, with no future opening date. Only the northern 1.8 km section, from Constable Road near Muriwai to the Tirikohua Point viewpoint, has reopened. Check <a href=\"https://www.doc.govt.nz/parks-and-recreation/places-to-go/auckland/places/muriwai-and-te-henga-area/tracks/te-henga-walkway/\">DOC</a> for updates."
 ---
 ### “Spectacular” would be a big understatement for this Waitakere track. It immediately became a favourite of mine and the scenery is incomparable. Te Henga is truly one of Auckland’s finest gems.
 

@@ -530,3 +530,6 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
 .from-podcast { margin-top: 2.4rem; padding-top: 1.6rem; border-top: 1px solid var(--sage); }
 /* legal pages (podcast guest terms): smaller bold Roboto Slab section headings */
 .legal h2 { font-family: var(--font-body); font-weight: 700; font-size: 1.15rem; line-height: 1.4; letter-spacing: 0; margin-top: 1.8em; }
+/* closure or update notice at the top of a guide */
+.post-notice { border-left: 4px solid var(--espresso); background: var(--sage); color: var(--ink); padding: 0.9rem 1.1rem; margin: 0 0 2rem; max-width: var(--measure); line-height: 1.6; }
+.post-notice a { color: var(--espresso); }
