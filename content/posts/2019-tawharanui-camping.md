@@ -159,7 +159,7 @@ On a summer's day, the beach is my first choice. I love to relax on the white sa
 
 ![A white nudibranch with bright orange spots and purple tentacles in a rock pool at Tāwharanui](/images/blog/tawharanui-nudibranch-rock-pool.jpg)
 
-Tāwharanui is SO good for snorkelling. Head to the rocks at the west end of the beach, near the campground. You'll see some friendly snapper, plus other species like spotties (the pale ones with a black spot on the side), pufferfish and octopus. You might even see some rays. You never know what will swim past, but that's what I've seen.
+Tāwharanui is SO good for snorkelling. Head to the rocks at the west end of the beach, near the campground. You'll see some friendly snapper, plus other species like spotties (the pale ones with a black spot on the side), pufferfish and octopus. I'm no fish expert, but I'm pretty sure I've seen parore, red moki and wrasse too. You might even see some rays. You never know what will swim past!
 
 It comes down to the weather on the day. Pick a calm one, and check the tides, wind and swell before you get in, as it can get stormy with big waves.
 
