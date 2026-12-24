@@ -159,7 +159,7 @@ On a summer's day, the beach is my first choice. I love to relax on the white sa
 
 ![A white nudibranch with bright orange spots and purple tentacles in a rock pool at Tāwharanui](/images/blog/tawharanui-nudibranch-rock-pool.jpg)
 
-Tāwharanui is SO good for snorkelling. Head to the rocks at the west end of the beach, near the campground. You'll see snapper, and you might see some rays.
+Tāwharanui is SO good for snorkelling. Head to the rocks at the west end of the beach, near the campground. You'll see some friendly snapper, plus other species like spotties (the pale ones with a black spot on the side), pufferfish and octopus. You might even see some rays. You never know what will swim past, but that's what I've seen.
 
 It comes down to the weather on the day. Pick a calm one, and check the tides, wind and swell before you get in, as it can get stormy with big waves.
 
@@ -177,23 +177,9 @@ Anchor Bay is the main beach. To the east of it there's another small beach you 
 
 ### Walk the Ecology Trail
 
-If you're short on time, do this one. It's the best walk for native wildlife. It starts from the Sanctuary Hut, near the main car park, and you follow the yellow markers for 4km, which takes about two hours return.
+If you're short on time, do this one. It's the best walk for seeing birds. It starts from the Sanctuary Hut, near the main car park, and you follow the yellow markers for 4km, which takes about two hours return.
 
 ![Wooden track sign at Tāwharanui pointing to the North Coast Trail, Ecology Trail, Fishermans Track, Sanctuary Hut and Westend Track](/images/blog/tawharanui-ecology-trail-sign.jpg)
-
-### Walk out to Takatu Point
-
-For a longer walk, head out to the lookout at the end of the peninsula. On a clear day you can see as far as Whangārei Heads, Great Barrier Island and the Coromandel.
-
-There are mountain bike trails too. Some tracks are for walkers only, including the Ecology Trail and the Westend Track, so check the signs before you ride.
-
-A lot of the park is also a working farm, so leave every gate the way you found it.
-
-![Evening view over farmland and the coastline at Tāwharanui](/images/blog/tawharanui-evening-view-from-farmland.jpg)
-
-## The birds you might see
-
-What used to be farmland has been restored over many years, and so much birdlife has come back. There's a predator-proof fence across the peninsula, which is why the wildlife here is so good. Dogs aren't allowed, since it's a sanctuary.
 
 These are the birds I've seen at Tāwharanui:
 
@@ -212,6 +198,20 @@ These are the birds I've seen at Tāwharanui:
 ![A kererū sitting in a leafy tree at Tāwharanui](/images/blog/tawharanui-kereru.jpg)
 
 ![A kākā perched on a tree trunk at Tāwharanui](/images/blog/tawharanui-kaka.jpg)
+
+### Walk out to Takatu Point
+
+For a longer walk, head out to the lookout at the end of the peninsula. On a clear day you can see as far as Whangārei Heads, Great Barrier Island and the Coromandel.
+
+There are mountain bike trails too. Some tracks are for walkers only, including the Ecology Trail and the Westend Track, so check the signs before you ride.
+
+A lot of the park is also a working farm, so leave every gate the way you found it.
+
+![Evening view over farmland and the coastline at Tāwharanui](/images/blog/tawharanui-evening-view-from-farmland.jpg)
+
+## Why the wildlife is so good
+
+What used to be farmland has been restored over many years, and so much birdlife has come back. There's a predator-proof fence across the peninsula, which is why the wildlife here is so good. Dogs aren't allowed, since it's a sanctuary.
 
 So much of that is down to volunteers. The Tāwharanui Open Sanctuary Society, or TOSSI, does trapping and planting days with the council, and you can get involved through [their website](https://www.tossi.org.nz/). If trapping sounds like your thing, I talked all about conservation with [Sam the Trap Man on the podcast](https://abigailhannah.nz/131-conservation-and-lessons-from-the-bush-with-bushman-sam-the-trap-man/).
 

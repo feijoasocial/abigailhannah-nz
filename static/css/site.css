@@ -533,3 +533,10 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
 /* closure or update notice at the top of a guide */
 .post-notice { border-left: 4px solid var(--espresso); background: var(--sage); color: var(--ink); padding: 0.9rem 1.1rem; margin: 0 0 2rem; max-width: var(--measure); line-height: 1.6; }
 .post-notice a { color: var(--espresso); }
+/* tables in posts and episode articles: grid lines and room to read, on every screen */
+.prose table { width: 100%; border-collapse: collapse; margin: 1.6rem 0 2rem; line-height: 1.5; }
+.prose th, .prose td { border: 1px solid var(--moss); padding: 0.7rem 0.85rem; text-align: left; vertical-align: top; }
+.prose thead th { background: var(--sage); }
+.prose thead:not(:has(th:not(:empty))) { display: none; }
+.prose td:first-child { width: 30%; }
+@media (max-width: 560px) { .prose table { font-size: 0.95rem; } .prose th, .prose td { padding: 0.6rem 0.65rem; } }
